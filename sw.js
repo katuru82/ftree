@@ -15,7 +15,7 @@
  * =====================================================================================
  */
 
-const APP_VERSION = 'v11.1.4';
+const APP_VERSION = 'v1.0.2';
 // Generate a unique cache name based on the service worker's path (folder name)
 // This allows multiple instances of the app to run on the same domain without cache conflicts.
 const PATH_KEY = self.location.pathname.replace(/[^a-zA-Z0-9]/g, '-');
@@ -25,7 +25,7 @@ const CACHE_NAME = `ftree-${PATH_KEY}-${APP_VERSION}`;
 const URLS_TO_CACHE = [
     './',
     './index.html',
-    './ADM/admin.html',
+    './admin/index.html',
     './app.js',
     './config.json',
     './app_icons/icon-192.png',
