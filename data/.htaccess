@@ -1,0 +1,4 @@
+# Prevent access to the database file
+<Files "*.db">
+    Require all denied
+</Files>
